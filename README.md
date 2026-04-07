@@ -25,7 +25,7 @@ A complete full-stack MERN application focusing on robust authentication, securi
 
 1. **Clone the repository** (if applicable) or navigate to the project directory:
    ```bash
-   cd auth-app
+   cd auth-system
    ```
 
 2. **Backend Setup**:
